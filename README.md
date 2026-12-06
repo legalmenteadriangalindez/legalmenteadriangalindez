@@ -171,7 +171,7 @@ No todos mis proyectos están terminados, y eso también es parte del proceso. E
     <p>Prototipo de gestión de dispositivos financiados,
        con seguimiento de pagos y simulación de bloqueo
        y desbloqueo autorizados.</p>
-    <p><sub>🚧 PRÓXIMAMENTE · ACCESO PRIVADO</sub></p>
+    <p><sub>ACCESO PRIVADO</sub></p>
     <details>
       <summary><b>🔒 Solicitar información o colaboración</b></summary>
       <p>Este proyecto está planificado con código fuente privado y no estará disponible públicamente.</p>
